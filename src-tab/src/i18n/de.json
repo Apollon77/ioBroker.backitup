@@ -121,7 +121,7 @@
     "Backup is running...": "Sicherung läuft ...",
     "Run of %s": "Lauf vom %s",
     "Errors in this run": "Fehler in diesem Lauf",
-    "Copy log": "Protokoll kopieren",
+    "Copy log": "Log kopieren",
     "No log for the failed run": "Kein Protokoll für den fehlgeschlagenen Lauf",
     "The run of %s stopped before its log was saved. The error message is in the ioBroker log of %s.": "Der Lauf vom %s wurde abgebrochen, bevor sein Protokoll gespeichert wurde. Die Fehlermeldung steht im ioBroker-Protokoll von %s.",
     "Below is the last saved run.": "Unten steht der zuletzt gespeicherte Lauf.",
